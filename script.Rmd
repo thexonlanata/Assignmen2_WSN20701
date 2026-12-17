@@ -1,0 +1,6 @@
+---
+title: "Assignment 2"
+author: "Thexon Lanata Sosrodjojo"
+output: pdf_document
+---
+## Plotting some data
