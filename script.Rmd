@@ -4,3 +4,21 @@ author: "Thexon Lanata Sosrodjojo"
 output: pdf_document
 ---
 ## Plotting some data
+
+# Import library
+library(datasets)
+library(ggplot2)
+
+# Add data
+data = mtcars
+
+# Plott
+ggplot(data, aes( y = hp))+
+  geom_boxplot()
+
+# Save file
+ggsave(
+       filename = "myggplot.png",
+       path = "Figs"
+      )        
+        
